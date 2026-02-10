@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="/assest/css/navbar.css">
+  <link rel="stylesheet" href="/assest/css/shop.css">
+  <link rel="stylesheet" href="/assest/css/toast.css">
+  <link rel="stylesheet" href="">
+  <!-- <link rel="stylesheet" href="/css/navbar.css"> -->
+  <script src="https://kit.fontawesome.com/42d0903f44.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="overlay-loder" id="overlay-loder">
+    <div class="loader"></div>
+  </div>
+  <div class="toast " id="ToastNoticfation">
+    <div class="tickk_icon">
+      <i class="fa-solid fa-2x1 circle" style=" color: var(--toast-color)"></i>
+      <div class="sucess">
+        <span class="span" id="Status">Success</span>
+        <span class="changes" id="status_massage">Your changes has been saved</span>
+      </div>
+    </div>
+    <i class="fa-solid fa-xmark" id="cross"></i>
+    <div class="line" id="blue_line"></div>
+
+  </div>
+
+  <div class="main_form_class">
+    <form class="fom_part" id="registeration_form" style=" visibility: hidden;
+        opacity: 0;
+        pointer-events: none;">
+      <div class="form_heading2">
+        <h1>Registration Form</h1>
+      </div>
+
+      <div class="form_first_input">
+        <input type="text" placeholder="Name" class="form_input_main" id="User">
+        <input type="text" placeholder="Email" class="form_input_main" id="email">
+      </div>
+      <div class="form_second_part">
+        <input type="text" placeholder="Enter your contact number" class="form_input_another" id="contact_no">
+
+      </div>
+      <div class="form_first_input">
+        <input type="text" placeholder="Enter password" class="form_input_main" id="passward">
+        <input type="text" placeholder="Re-Enter password" class="form_input_main" id="Enter">
+      </div>
+      <div class="form_second_part">
+        <button class="registeration_btn" type="submit" id="submit_form">create</button>
+      </div>
+      <div class="form_paragraph">
+        <p>Already have an account <span class="form_colored">Login here</span></p>
+      </div>
+    </form>
+  </div>
+  <div class="pop_overlay-profile " id="overlay-profile" style=" visibility: hidden;
+        opacity: 0;
+        pointer-events: none;">
+    <div class="card2">
+      <h2 class="card-h2" id="loginuser">Hello User</h2>
+      <p class="card-para">To access your Meesho account</p>
+      <button class="button_btn" id="butn"> Sign Up</button>
+      <button class="button_btn" id="logout" style="display: none;">logout</button>
+    </div>
+  </div>
+  <div class="main_form" id="mainformm" style=" visibility: hidden;
+        opacity: 0;
+        pointer-events: none;">
+    <form class="fom" id="signInform">
+      <div class="form_heading">
+        <h1>Login</h1>
+      </div>
+      <div class="form_second">
+        <input type="text" placeholder="Enter username" class="form_input2" id="loginUser">
+      </div>
+      <div class="form_second">
+        <input type="text" placeholder="Enter password" class="form_input2" id="loginPass">
+      </div>
+      <div class="form_second">
+        <button class="form_btn" type="submit">Login</button>
+      </div>
+      <div class="form_para">
+        <p>Don't have an account <span class="form_color"> <span id="signUpBtnSpan">sign up</span> here</span></p>
+      </div>
+    </form>
+
+  </div>
+  <div class="navbar_cointainer">
+    <div class="navbar">
+      <div>
+        <h1>SHOP.CO</h1>
+      </div>
+      <div class="nav_list">
+        <ul class="nav-list">
+          <select>
+            <option>Shop</option>
+          </select>
+          <li class="nav-item">
+            <a href="#" class="nav-link">On Sale</a>
+          </li>
+          <li class="nav-item"><a href="#" class="nav-link">New Arrivals</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Brands</a></li>
+        </ul>
+      </div>
+
+
+      <div class="search-box-4">
+        <span class="icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+        <input type="text" placeholder="Search" id="searchInput">
+      </div>
+      <div class="icon_div">
+        <i class="fa-solid fa-cart-shopping icons" id="cart_icon"></i>
+        <i class="fa-solid fa-user icons" id="login" >
+        </i>
+      </div>
+      <div class="nav_left">
+        <div class="hamburger">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+   <div class="page-top">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/" class="crumb">Home</a>
+    <span class="sep">></span>
+    <span class="crumb current">Casual></span>
+  </nav>
+
+ 
+</div>
+  <div class="five_container_main">
+    <div class="five_container">
+      <!-- left -->
+      <div class="five_container_left">
+        <div class="left_five">
+          <h1>Filter</h1>
+          <hr>
+          <div class="icon_five">
+            <p>T-Shirt</p><i class="fa-solid fa-greater-than"></i>
+          </div>
+          <div class="icon_five">
+            <p>Shorts</p><i class="fa-solid fa-greater-than"></i>
+          </div>
+          <div class="icon_five">
+            <p>Shirt</p><i class="fa-solid fa-greater-than"></i>
+          </div>
+          <div class="icon_five">
+            <p>Huddy</p><i class="fa-solid fa-greater-than"></i>
+          </div>
+          <div class="icon_five">
+            <p>Jeans</p><i class="fa-solid fa-greater-than"></i>
+          </div>
+          <h1>Price</h1>
+          <input type="range" placeholder="text">
+          <h1>Colors</h1>
+          <div class="circle_five">
+            <i class="fa-solid fa-circle" style="color: #2ef514;"></i>
+            <i class="fa-solid fa-circle" style="color: #ec1e1e;"></i>
+            <i class="fa-solid fa-circle" style="color: #e0f405;"></i>
+            <i class="fa-solid fa-circle" style="color: #3d3803;"></i>
+            <i class="fa-solid fa-circle" style="color: #17ebe7;"></i>
+            <i class="fa-solid fa-circle" style="color: #260bbd;"></i>
+            <i class="fa-solid fa-circle" style="color: #960ec0;"></i>
+            <i class="fa-solid fa-circle" style="color: #b80d87;"></i>
+            <i class="fa-solid fa-circle" style="color: #b3b1b2;"></i>
+            <i class="fa-solid fa-circle" style="color: #0c0109;"></i>
+          </div>
+          <hr>
+          <div class="size_five">
+            <h1>Size</h1><span>^</span>
+          </div>
+          <div class="button_five">
+            <button class="btn_five">XX small</button>
+            <button class="btn_five">X small</button>
+            <button class="btn_five_small">small</button>
+            <button class="btn_five">Medium</button>
+            <button class="btn_five_large"> large</button>
+            <button class="btn_five">X large</button>
+            <button class="btn_five">XX large</button>
+            <button class="btn_five">3X large</button>
+            <button class="btn_five">4X large</button>
+          </div>
+          <hr>
+          <div class="dress_five">
+            <h1>Dress Style</h1>
+            <div class="icon_five">
+              <p>causal</p><i class="fa-solid fa-greater-than"></i>
+            </div>
+            <div class="icon_five">
+              <p>Formal</p><i class="fa-solid fa-greater-than"></i>
+            </div>
+            <div class="icon_five">
+              <p>Party</p><i class="fa-solid fa-greater-than"></i>
+            </div>
+            <div class="icon_five">
+              <p>Gym</p><i class="fa-solid fa-greater-than"></i>
+            </div>
+            <button class="dress_five_btn">Apply filter</button>
+          </div>
+        </div>
+
+
+      </div>
+      <!-- right -->
+
+      <div class="five_container_Right" id="shop_cointainer">
+        <div class="casual">
+           <div class="header-row">
+    <h1 class="page-title">Casual</h1>
+
+  </div>
+  <div class="results-and-sort">
+    <div class="results-info">Showing <strong>1-10</strong> of <strong>100</strong> Products</div>
+
+    <div class="sort-by">
+      <label for="sortSelect" class="sort-label">Sort by:</label>
+      <select id="sortSelect" class="sort-select" aria-label="Sort products">
+        <option>Most Popular</option>
+       
+      </select>
+    </div>
+  </div>
+        </div>
+      </div>
+      <div class="five_last">
+        <div class="previous" id="previous">
+          <button class="five_last_btn"><i class="fa-solid fa-arrow-left"></i> Previous</button>
+        </div>
+        <div class="five_last_para" id="buttons">
+          
+
+        </div>
+       <div class="next" id="next">
+         <button class="five_last_btn">Next<i class="fa-solid fa-arrow-right"></i></button>
+       </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div id="mainn">
+    <footer class="footer">
+      <div class="email_box_main">
+        <div class="email_box">
+          <h1>STAY UP TO DATE ABOUT<br> OUR OFFERS</h1>
+          <div class="email_box_two">
+            <input type="text" placeholder="Enter your email address" class="email_box_two_input">
+            <button class="email_box_two_input">Suscribe to Newsletter</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-container">
+        <div class="footer-section about">
+          <h2 class="logo">SHOP.CO</h2>
+          <p>We have clothes that suits your style and which you’re proud to wear. From women to men.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h3>COMPANY</h3>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Works</a></li>
+            <li><a href="#">Career</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>HELP</h3>
+          <ul>
+            <li><a href="#">Customer Support</a></li>
+            <li><a href="#">Delivery Details</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>FAQ</h3>
+          <ul>
+            <li><a href="#">Account</a></li>
+            <li><a href="#">Manage Deliveries</a></li>
+            <li><a href="#">Orders</a></li>
+            <li><a href="#">Payments</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>RESOURCES</h3>
+          <ul>
+            <li><a href="#">Free eBooks</a></li>
+            <li><a href="#">Development Tutorial</a></li>
+            <li><a href="#">How to - Blog</a></li>
+            <li><a href="#">Youtube Playlist</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Shop.co &copy; 2000-2023. All Rights Reserved</p>
+        <div class="payment-icons">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Visa_Logo.png" alt="Visa" class="footer_img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" alt="PayPal" class="footer_img">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrx0orYUTJbEtlWc_RcLN4QPR1Nr-I-6N_iQ&s"
+            alt="Apple Pay" class="footer_img">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR4ArUxtci1ip0bL0K9hs9QtwcJGy_gu9iYA&s"
+            alt="Google Pay" class="footer_img">
+        </div>
+      </div>
+    </footer>
+  </div>
+
+<script src="/assest/js/navbar.js"></script>
+  <script src="/assest/js/products.js"></script>
+  <script src="/assest/js/shop.js"></script>
+
+
+
+</body>
+
+</html>

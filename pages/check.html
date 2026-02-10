@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="/assest/css/navbar.css">
+  <link rel="stylesheet" href="/assest/css/toast.css">
+    <link rel="stylesheet" href="/assest/css/check.css">
+  <script src="https://kit.fontawesome.com/42d0903f44.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="overlay-loder" id="overlay-loder">
+    <div class="loader"></div>
+  </div>
+  <div class="toast " id="ToastNoticfation">
+    <div class="tickk_icon">
+      <i class="fa-solid fa-2x1 circle" style=" color: var(--toast-color)"></i>
+      <div class="sucess">
+        <span class="span" id="Status">Success</span>
+        <span class="changes" id="status_massage">Your changes has been saved</span>
+      </div>
+    </div>
+    <i class="fa-solid fa-xmark" id="cross"></i>
+    <div class="line">
+    </div>
+  </div>
+  <div class="main_form_class">
+    <form class="fom_part" id="registeration_form" style=" visibility: hidden;
+        opacity: 0;
+        pointer-events: none;">
+      <div class="form_heading2">
+        <h1>Registration Form</h1>
+      </div>
+      <div class="form_first_input">
+        <input type="text" placeholder="Name" class="form_input_main" id="User">
+        <input type="text" placeholder="Email" class="form_input_main" id="email">
+      </div>
+      <div class="form_second_part">
+        <input type="text" placeholder="Enter your contact number" class="form_input_another" id="contact_no">
+      </div>
+      <div class="form_first_input">
+        <input type="text" placeholder="Enter password" class="form_input_main" id="passward">
+        <input type="text" placeholder="Re-Enter password" class="form_input_main" id="Enter">
+      </div>
+      <div class="form_second_part">
+        <button class="registeration_btn" type="submit" id="submit_form">create</button>
+      </div>
+      <div class="form_paragraph">
+        <p>Already have an account <span class="form_colored">Login here</span></p>
+      </div>
+    </form>
+  </div>
+  <div class="pop_overlay-profile " id="overlay-profile" style=" visibility: hidden;
+        opacity: 0;
+        pointer-events: none;">
+    <div class="card2">
+      <h2 class="card-h2" id="loginuser">Hello User</h2>
+      <p class="card-para">To access your Meesho account</p>
+      <button class="button_btn" id="butn"> Sign Up</button>
+      <button class="button_btn" id="logout" style="display: none;"> Logout</button>
+    </div>
+  </div>
+  <div class="main_form" id="mainformm" style=" visibility: hidden;
+        opacity: 0;
+        pointer-events: none;">
+    <form class="fom" id="signInform">
+      <div class="form_heading">
+        <h1>Login</h1>
+      </div>
+      <div class="form_second">
+        <input type="text" placeholder="Enter username" class="form_input2" id="loginUser">
+      </div>
+      <div class="form_second">
+        <input type="text" placeholder="Enter password" class="form_input2" id="loginPass">
+      </div>
+      <div class="form_second">
+        <button class="form_btn" type="submit">Login</button>
+      </div>
+      <div class="form_para">
+        <p>Don't have an account <span class="form_color"> <span id="signUpBtnSpan">sign up</span> here</span></p>
+      </div>
+    </form>
+  </div>
+   <div class="navbar_cointainer">
+    <div class="navbar">
+      <div>
+        <h1>SHOP.CO</h1>
+      </div>
+      <div class="nav_list">
+        <ul class="nav-list">
+          <select>
+            <option>Shop</option>
+          </select>
+          <li class="nav-item">
+            <a href="#" class="nav-link">On Sale</a>
+          </li>
+          <li class="nav-item"><a href="#" class="nav-link">New Arrivals</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Brands</a></li>
+        </ul>
+      </div>
+      <div class="search-box-4">
+        <span class="icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+        <input type="text" id="searchInput" placeholder="Search">
+      </div>
+      <div class="icon_div">
+        <i class="fa-solid fa-cart-shopping icons"></i>
+        <i class="fa-solid fa-user icons" id="login">
+        </i>
+      </div>
+      <div class="nav_left">
+        <div class="hamburger">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="cointainer_checkout">
+    <div class="right_checkout">
+      <h1 class="check_heading">Checkout</h1>
+      <p class="check_para">Contact Information</p>
+      <input class="input" type="text" placeholder="email">
+      <p class="para"><i class="fa-solid fa-clipboard-check"></i> keep me up to date on news and offers</p>
+      <div class="shipping_add">
+        <h2>Shipping Address</h2>
+        <div class="input_part">
+          <div class="first">
+            <input class="name" type="text" placeholder="first name">
+            <input class="name" type="text" placeholder="last name">
+          </div>
+          <div class="large_input">
+            <input class="address" type="text" placeholder="address ">
+          </div>
+          <div class="first">
+
+            <input class="name" type="text" placeholder="city">
+            <input class="name" type="text" placeholder="pistol code">
+          </div>
+
+        </div>
+      </div>
+      <div class="payment_method">
+        <h2>Payment Method</h2>
+        <div class="credit">
+          <div class="card">
+            <p><input type="checkbox"> Credit card</p>
+          </div>
+          <div class="card">
+            <p><input type="checkbox"> apple pay</p>
+          </div>
+          <div class="card">
+            <p><input type="checkbox"> Pay pal</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="order_summary">
+      <h1>Order Summary</h1>
+   <div class="tshirt_image" id="tshirt_image">
+ 
+   </div>
+   <div style="border: 1px solid rgb(201, 198, 198);"></div>
+      <div class="subtotal"  >
+        <h3 class="total_price">Subtotal</h3>
+        <p class="total_price" id="subtotall">$19.99</p>
+      </div>
+      <div class="subtotal"  >
+        <h3 class="total_price">Discount</h3>
+        <p class="total_price" id="Discount">20%</p>
+      </div>
+        <div class="Shipping">
+        <h3 class="total_price">Shipping</h3>
+        <p class="total_price">free</p>
+      </div>
+   <div style="border: 1px solid rgb(201, 198, 198);"></div>
+       <div class="Total">
+        <h1 class="total_price">Total</h1>
+        <p class="total_price" id="total">$19.99</p>
+      </div>
+      <div class="place_btn">
+        <button class="order_btn" id="placeorder">Place Order</button>
+  </div>
+  <script src="/assest/js/navbar.js"></script>
+  <script src="/assest/js/products.js"></script>
+  <script src="/assest/js/check.js"></script>
+</body>
+</html>

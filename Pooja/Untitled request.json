@@ -1,0 +1,30 @@
+{
+  "name": "Untitled request",
+  "request": {
+    "type": "http",
+    "url": "https://www.backcrafter.shop/api/v1/store/bulkcreate",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "POST",
+    "queryParams": [],
+    "headers": [
+      {
+        "id": 1768804915557,
+        "key": "api-key",
+        "value": "sk_all_li4e044249150849665d4325b19787847488e04b57cd505bc9",
+        "isEnabled": true,
+        "description": "",
+        "dataType": "string"
+      }
+    ],
+    "body": "{\n    \"schema\":\"productss\",\n    \"data\":[\n{\n\"productName\": \"One Life Graphic T-shirt\",\n\"priceWithoutDiscount\": \"$300\",\n\"priceWithDiscount\": \"$230\",\n\"discount\": \"40%\",\n\"description\": \"This graphic t-shirt which is perfect for any occassion. Crafted from a soft and breathable fabric, its offer superior comfort and style.\",\n\"color\": [\n{\n\"colorName\": \"grey\",\n\"colorCode\": \"#808080\",\n\"stock\": true\n}\n],\n\"size\": [\n{\n\"size\": \"small\",\n\"priceIncrease\": \"20+\",\n\"stock\": false\n}\n],\n\"image\": [\n\"[https://encrypted-tbn0.gstatic.com/shopping?q=tbn](https://encrypted-tbn0.gstatic.com/shopping?q=tbn):ANd9GcTsQdkkBTvbzH1-FSmH4bovPxi8LqTcSTvPTBYhQqQNcfYUY6BqRLvsKFYMZ1DX6a-xpTs0PNYry9mq7MAihkJKYqSErID76uPI-v2wkkwDjxWyUmErqSfg\",\n\"[https://encrypted-tbn3.gstatic.com/shopping?q=tbn](https://encrypted-tbn3.gstatic.com/shopping?q=tbn):ANd9GcS3GoKcOqpWyIvKh-A1MUzufynoDmacuDUK8b38HJTzWSheCwp3Ai92meKayy1VLY32-bVLGNo_tQkDoTpwAhrJ12mYPuoAOre2vCRtRTrBugYkwExPpJQ5\",\n\"[https://encrypted-tbn1.gstatic.com/shopping?q=tbn](https://encrypted-tbn1.gstatic.com/shopping?q=tbn):ANd9GcSavIvCxO-t8jsNgxO7RizR6HO-sA3Qp1wcFA9bnfidKgit4Lmytg7gzsc_M8MymSy6SVtrdtanHwcxqPgyZa9KtEP8hzX5QPDM5n7iWVpW\"\n],\n\"category\": \"girl's wear\",\n\"subCategory\": \"t-shirt\",\n\"fabric\": \"cotton\",\n\"slug\": \"abstruct t-shirt\"\n},\n{\n\"productName\": \"Urban Vibes Hoodie\",\n\"priceWithoutDiscount\": \"$500\",\n\"priceWithDiscount\": \"$400\",\n\"discount\": \"20%\",\n\"description\": \"Stay cozy with this stylish hoodie. Made from soft fleece, it offers warmth and comfort.\",\n\"color\": [\n{\n\"colorName\": \"black\",\n\"colorCode\": \"#000000\",\n\"stock\": true\n},\n{\n\"colorName\": \"black\",\n\"colorCode\": \"#b91717ff\",\n\"stock\": true\n},\n{\n\"colorName\": \"black\",\n\"colorCode\": \"#2ec0b6ff\",\n\"stock\": true\n}\n],\n\"size\": [\n{\n\"size\": \"medium\",\n\"priceIncrease\": \"30+\",\n\"stock\": true\n}\n],\n\"image\": [\n\"[https://encrypted-tbn0.gstatic.com/shopping?q=tbn](https://encrypted-tbn0.gstatic.com/shopping?q=tbn):ANd9GcQdUMTAqI8STv9kkmEixthAjuZ-vKuRqPR8QxTmKqHaZmWYqrTF-09zyfYfvCWtriHms2ttQ3Yj8kv3aQ2VUKHLvk3LzuM7SrYky-breKzQxqkma36zOuqcUFU\",\n\"[https://encrypted-tbn0.gstatic.com/shopping?q=tbn](https://encrypted-tbn0.gstatic.com/shopping?q=tbn):ANd9GcT8vXUQiSO-rFx8Xs9KDywDeJ1WKF0aJ7usrlsO1JiYQ8iqIQlI27t_UcSYDl82dAyUcs1wnNbqzo-AZbK2-NvuaYN6LKiObjbDrq67EITlbE2PIE6OKSJv_IM\",\n\"[https://encrypted-tbn0.gstatic.com/shopping?q=tbn](https://encrypted-tbn0.gstatic.com/shopping?q=tbn):ANd9GcTF8IufogfjBOTDW0fxGR94qwmjLxcXTdrNRj7kprW2VhsjdxCef9MnyArlWpeIoaawk9nAY-ih2WgWytVMTKrC1-WTK9esYZfIpjAK30SkLyeZfBKJ9LKr\"\n],\n\"category\": \"men's wear\",\n\"subCategory\": \"hoodie\",\n\"fabric\": \"fleece\",\n\"slug\": \"urban hoodie\"\n},\n{\n\"productName\": \"Floral Summer Dress\",\n\"priceWithoutDiscount\": \"$450\",\n\"priceWithDiscount\": \"$315\",\n\"discount\": \"30%\",\n\"description\": \"Lightweight summer dress with vibrant floral patterns. Perfect for casual outings.\",\n\"color\": [\n{\n\"colorName\": \"white\",\n\"colorCode\": \"#e1d8d8ff\",\n\"stock\": true\n},\n{\n\"colorName\": \"red\",\n\"colorCode\": \"#a71313ff\",\n\"stock\": true\n},\n{\n\"colorName\": \"blue\",\n\"colorCode\": \"#2319adff\",\n\"stock\": true\n}\n],\n\"size\": [\n{\n\"size\": \"small\",\n\"priceIncrease\": \"0+\",\n\"stock\": true\n},\n{\n\"size\": \"medium\",\n\"priceIncrease\": \"0+\",\n\"stock\": true\n},\n{\n\"size\": \"large\",\n\"priceIncrease\": \"0+\",\n\"stock\": true\n}\n],\n\"image\": [\n\"[https://encrypted-tbn1.gstatic.com/shopping?q=tbn](https://encrypted-tbn1.gstatic.com/shopping?q=tbn):ANd9GcQr5K9gu4Mz_BEmTeQCLerpJxOUkVsU1K4Os3v1rHEVdNvIoNAfaskxJPKQvcjFJk9Qp7ndFp9dtg1baf4MCt63ATVHlK1dTJQLHfkZ3XLv\",\n\"[https://encrypted-tbn2.gstatic.com/shopping?q=tbn](https://encrypted-tbn2.gstatic.com/shopping?q=tbn):ANd9GcQO1gnIwB6Mth43G4KeXzQAyEVbst4BtuhCT0LIo5tlaxetrQ0L5BddoHiPWdVJTJucnCqGyaooARBdtX8bgvZt2-nzzo0O-Q4jXGzi6cI\",\n\"[https://encrypted-tbn3.gstatic.com/shopping?q=tbn](https://encrypted-tbn3.gstatic.com/shopping?q=tbn):ANd9GcRAv2tQuW3rtD-4gL6Hhn_8ydrxOHi_nD0XWba1hzD_8nGMoubmzvxPdmES63Qo3VPXi2xLjhlJNItgkGfZXd7bq9jPMW0iEa1Ut55jf8M\"\n],\n\"category\": \"girl's wear\",\n\"subCategory\": \"dress\",\n\"fabric\": \"cotton\",\n\"slug\": \"floral dress\"\n},\n\n    ]\n  }",
+    "contentType": "application/json",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    },
+    "pathVariables": []
+  }
+}

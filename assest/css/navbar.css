@@ -1,0 +1,395 @@
+ *{
+  margin: 0;
+  padding: 0;
+
+    text-decoration: none;
+
+}
+.main_form_class{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+
+.overlay-loder{
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    display: none;
+    position: fixed;
+    background-color: white;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 100000000000000000;
+  
+  }
+  .overlay-loder.active{
+    display: flex;
+  }
+  .loader{
+    height: 50px;
+    width: 50px;
+    border: 5px solid black; 
+    border-radius: 50%;
+    border-left:5px solid white;
+    animation: spin .8s linear infinite;
+  }
+  @keyframes spin{
+    100%{
+      transform: rotate(360deg);
+    }
+  }
+
+#registeration_form{
+
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  position: absolute;
+  top: 50px;
+  z-index: 1000000000;
+  background-color: grey;
+
+ 
+}
+.fom_part{
+  
+    width: 100%;
+    max-width: 400px;
+    height:70vh ;
+    border-radius: 10px;
+        display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border: 1px solid black;
+    background-color:white;
+    color: black;
+    padding: 10px;
+   
+}
+.form_first_input{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 15px;
+    width: 100%;
+}
+.form_input_main{
+    height: 45px;
+    width: 100%;
+    border-radius: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+    color: black;
+    border: 1px solid black;
+  
+}
+.form_second_part{
+    display: flex;
+    justify-content: center;
+     width: 100%;
+}
+.form_input_another{
+    height: 45px;
+    width: 440px;
+     border-radius: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid black;
+}
+
+.registeration_btn{
+     height: 45px;
+    width: 450px;
+     border-radius: 10px;
+    border: 1px solid black;
+    background-color:black;
+    color: white;
+    cursor: pointer;
+    font-size: 17px;
+}
+.form_heading2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.form_colored{
+    color:black;
+}
+.form_paragraph{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.main_form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fom {
+  padding: 20px 0px;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border: 1px solid black;
+  background-color: rgb(198, 194, 194);
+}
+
+.form_first {
+  display: flex;
+  justify-content: space-evenly;
+}
+#signUpBtnSpan{
+  color: blue;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.form_input {
+  height: 45px;
+  width: 210px;
+  border-radius: 10px;
+  border: 1px solid green;
+}
+
+.form_second {
+  display: flex;
+  justify-content: center;
+}
+
+.form_input2 {
+  height: 45px;
+  width: 450px;
+  border-radius: 10px;
+  border: 1px solid black;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.form_btn {
+  height: 45px;
+  width: 450px;
+  border-radius: 10px;
+  border: 1px solid black;
+  background-color: black;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.form_heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form_color {
+  color: black;
+  font-size: 18px;
+}
+
+.form_para {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+#mainformm {
+ 
+
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  position: absolute;
+  z-index: 10000000000000000;
+  height: 100vh;
+  width: 100%;
+}
+
+
+.pop_overlay-profile {
+
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: rgb(243, 243, 243);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  position: absolute;
+  z-index: 10000;
+  right: 66px;
+  top: 51px;
+  border-radius: 20px;
+}
+
+.card2 {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  padding: 30px;
+  width: 220px;
+  text-align: center;
+  display: flex
+;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  
+}
+
+.card-h2 {
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 1.5em;
+}
+
+.card-para {
+  color: #666;
+  font-size: 0.95em;
+  margin-bottom: 20px;
+}
+
+
+.button_btn {
+  background-color: #a4288a;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background 0.3s ease;
+}
+
+.navbar_cointainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar {
+  width: 90%;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  z-index: 5;
+  padding: 9px;
+  position: relative;
+  top: 0;
+  right: 42px;
+  left: 5px;
+
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  align-items: center;
+} 
+
+.nav-list select {
+  border: none;
+  background: transparent;
+  font-size: 16px;
+}
+
+.nav-item {
+  position: relative;
+  margin: 0 15px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: black;
+  font-size: 14px;
+  text-transform: uppercase;
+  font-size: 16px;
+}
+
+.hamburger {
+  color: black;
+  position: relative;
+  top: 10px;
+}
+
+.nav_left {
+  height: 25px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.search-box-4 {
+  display: flex;
+  align-items: center;
+  border: 1px solid rgba(147, 149, 158, 0.615);
+  border-radius: 40px;
+  width: 600px;
+  height: 45px;
+  overflow: hidden;
+  background-color: rgb(176, 172, 172);
+  color: aliceblue;
+}
+
+@media screen and (min-width:815px) {
+  .hamburger {
+    display: none;
+  }
+
+}
+
+@media screen and (max-width:817px) {
+  .nav_list {
+    display: none;
+  }
+
+  .search-box-4 {
+    display: none;
+  }
+}
+
+
+.search-box-4 input {
+  border: none;
+  outline: none;
+  background: none;
+  width: 100%;
+}
+
+.icon_div {
+  display: flex;
+  gap: 20px;
+
+}
+
+
+.icon {
+  font-size: 16px;
+  padding: 10px;
+  color: rgb(48, 46, 46);
+}
+
+.icons {
+  font-size: 25px;
+  cursor: pointer;
+
+}

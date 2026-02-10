@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="/assest/css/style4.css">
+    <link rel="stylesheet" href="/assest/css/navbar.css">
+    <link rel="stylesheet" href="/assest/css/toast.css">
+  <script src="https://kit.fontawesome.com/94ca994b58.js" crossorigin="anonymous"></script>
+</head>
+
+<body>  
+  <div class="overlay-loder" id="overlay-loder">
+
+    <div class="loader"></div>
+  </div>
+  
+  
+  <div class="toast " id="ToastNoticfation">
+    <div class="tickk_icon">
+      <i class="fa-solid fa-2x1 circle" style=" color: var(--toast-color)"></i>
+      <div class="sucess">
+        <span class="span" id="Status">Success</span>
+        <span class="changes" id="status_massage">Your changes has been saved</span>
+      </div>
+    </div>
+    <i class="fa-solid fa-xmark" id="cross"></i>
+    <div class="line">
+    </div>
+  </div>
+
+  <div class="main_form_class">
+    
+    <form class="fom_part" id="registeration_form" style=" visibility: hidden;
+        opacity: 0;
+        pointer-events: none;">
+      <div class="form_heading2">
+        <h1>Registration Form</h1>
+      </div>
+
+      <div class="form_first_input">
+        <input type="text" placeholder="Name" class="form_input_main" id="User">
+        <input type="text" placeholder="Email" class="form_input_main" id="email">
+      </div>
+      <div class="form_second_part">
+        <input type="text" placeholder="Enter your contact number" class="form_input_another" id="contact_no">
+      </div>
+      <div class="form_first_input">
+        <input type="text" placeholder="Enter password" class="form_input_main" id="passward">
+        <input type="text" placeholder="Re-Enter password" class="form_input_main" id="Enter">
+      </div>
+      <div class="form_second_part">
+        <button class="registeration_btn" type="submit" id="submit_form">create</button>
+      </div>
+      <div class="form_paragraph">
+        <p>Already have an account <span class="form_colored">Login here</span></p>
+      </div>
+    </form>
+  </div>
+  <div class="pop_overlay-profile " id="overlay-profile" style=" visibility: hidden;
+        opacity: 0;
+        pointer-events: none;">
+    <div class="card2">
+      <h2 class="card-h2" id="loginuser">Hello User</h2>
+      <p class="card-para">To access your Meesho account</p>
+      <button class="button_btn" id="butn"> Sign Up</button>
+      <button class="button_btn" id="logout" style="display: none;"> Logout</button>
+    </div>
+  </div>
+
+
+  <div class="main_form" id="mainformm" style=" visibility: hidden;
+        opacity: 0;
+        pointer-events: none;">
+    <form class="fom" id="signInform">
+      <div class="form_heading">
+        <h1>Login</h1>
+      </div>
+      <div class="form_second">
+        <input type="text" placeholder="Enter username" class="form_input2" id="loginUser">
+      </div>
+      <div class="form_second">
+        <input type="text" placeholder="Enter password" class="form_input2" id="loginPass">
+      </div>
+      <div class="form_second">
+        <button class="form_btn" type="submit">Login</button>
+      </div>
+      <div class="form_para">
+        <p>Don't have an account <span class="form_color"> <span id="signUpBtnSpan">sign up</span> here</span></p>
+      </div>
+    </form>
+
+  </div>
+
+  <div class="navbar_cointainer">
+    <div class="navbar">
+      <div>
+        <h1>SHOP.CO</h1>
+      </div>
+      <div class="nav_list">
+        <ul class="nav-list">
+          <select>
+            <option>Shop</option>
+          </select>
+          <li class="nav-item">
+            <a href="#" class="nav-link">On Sale</a>
+          </li>
+          <li class="nav-item"><a href="#" class="nav-link">New Arrivals</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Brands</a></li>
+
+        </ul>
+      </div>
+
+
+      <div class="search-box-4">
+        <span class="icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+        <input type="text" placeholder="Search">
+      </div>
+      <div class="icon_div">
+        <i class="fa-solid fa-cart-shopping icons " id="cart_icon"></i>
+        <i class="fa-solid fa-user icons" id="login"></i>
+      </div>
+      <div class="nav_left">
+        <div class="hamburger">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+  <hr>
+  <div class="secondpage_cointainer" id="secondpage_cointainer">
+
+  </div>
+  <section>
+    <div class="rating_cointainer">
+      <div class="details">
+        <div class="product">
+          <h2>Product Details</h2>
+        </div>
+        <div class="review">
+          <h2>Rating & Reviews</h2>
+        </div>
+        <div class="faq">
+          <h2>details</h2>
+        </div>
+      </div>
+      <hr style="color: black;">
+      <div class="allreview">
+        <h2>All Reviews<span>(451)</span></h2>
+        <div class="btn_latest">
+          <button class="latest_btn">Latest</button>
+          <button class="write_btn">Write a Review</button>
+        </div>
+
+      </div>
+
+
+      <div class="star_cointainer">
+        <div class="samartha_div">
+          <div class="yellow_stardiv">
+            <div class="star_icon">
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star-half" style="color: #FFD43B;"></i>
+            </div>
+            <div class="three_dot">
+              <i class="fa-solid fa-ellipsis"></i>
+            </div>
+          </div>
+          <div class="tick_heading">
+            <h2>Samantha D. <span><i class="fa-regular fa-circle-check" style="color: #3dff4a;"></i></span></h2>
+
+
+
+          </div>
+          <p>"I an absolutly like this t-shirt!The design is unique and the febric feel so comfortable.As a fellow
+            designer,I appreciate to attention to details.It's become my favourate go to shirt."</p>
+
+          <p>Posted on August14,2023</p>
+
+
+        </div>
+
+        <div class="samartha_div">
+          <div class="yellow_stardiv">
+            <div class="star_icon">
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star-half" style="color: #FFD43B;"></i>
+            </div>
+            <div class="three_dot">
+              <i class="fa-solid fa-ellipsis"></i>
+            </div>
+          </div>
+          <div class="tick_heading">
+            <h2>Samantha D. <span><i class="fa-regular fa-circle-check" style="color: #3dff4a;"></i></span></h2>
+
+
+
+          </div>
+          <p>"I an absolutly like this t-shirt!The design is unique and the febric feel so comfortable.As a fellow
+            designer,I appreciate to attention to details.It's become my favourate go to shirt."</p>
+
+          <p>Posted on August14,2023</p>
+
+
+        </div>
+        <div class="samartha_div">
+          <div class="yellow_stardiv">
+            <div class="star_icon">
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star-half" style="color: #FFD43B;"></i>
+            </div>
+            <div class="three_dot">
+              <i class="fa-solid fa-ellipsis"></i>
+            </div>
+          </div>
+          <div class="tick_heading">
+            <h2>Samantha D. <span><i class="fa-regular fa-circle-check" style="color: #3dff4a;"></i></span></h2>
+
+
+
+          </div>
+          <p>"I an absolutly like this t-shirt!The design is unique and the febric feel so comfortable.As a fellow
+            designer,I appreciate to attention to details.It's become my favourate go to shirt."</p>
+
+          <p>Posted on August14,2023</p>
+
+
+        </div>
+        <div class="samartha_div">
+          <div class="yellow_stardiv">
+            <div class="star_icon">
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star-half" style="color: #FFD43B;"></i>
+            </div>
+            <div class="three_dot">
+              <i class="fa-solid fa-ellipsis"></i>
+            </div>
+          </div>
+          <div class="tick_heading">
+            <h2>Samantha D. <span><i class="fa-regular fa-circle-check" style="color: #3dff4a;"></i></span></h2>
+
+
+
+          </div>
+          <p>"I an absolutly like this t-shirt!The design is unique and the febric feel so comfortable.As a fellow
+            designer,I appreciate to attention to details.It's become my favourate go to shirt."</p>
+
+          <p>Posted on August14,2023</p>
+
+
+        </div>
+        <div class="samartha_div">
+          <div class="yellow_stardiv">
+            <div class="star_icon">
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star-half" style="color: #FFD43B;"></i>
+            </div>
+            <div class="three_dot">
+              <i class="fa-solid fa-ellipsis"></i>
+            </div>
+          </div>
+          <div class="tick_heading">
+            <h2>Samantha D. <span><i class="fa-regular fa-circle-check" style="color: #3dff4a;"></i></span></h2>
+
+
+
+          </div>
+          <p>"I an absolutly like this t-shirt!The design is unique and the febric feel so comfortable.As a fellow
+            designer,I appreciate to attention to details.It's become my favourate go to shirt."</p>
+
+          <p>Posted on August14,2023</p>
+
+
+        </div>
+        <div class="samartha_div">
+          <div class="yellow_stardiv">
+            <div class="star_icon">
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+              <i class="fa-solid fa-star-half" style="color: #FFD43B;"></i>
+            </div>
+            <div class="three_dot">
+              <i class="fa-solid fa-ellipsis"></i>
+            </div>
+          </div>
+          <div class="tick_heading">
+            <h2>Samantha D. <span><i class="fa-regular fa-circle-check" style="color: #3dff4a;"></i></span></h2>
+
+
+
+          </div>
+          <p>"I an absolutly like this t-shirt!The design is unique and the febric feel so comfortable.As a fellow
+            designer,I appreciate to attention to details.It's become my favourate go to shirt."</p>
+
+          <p>Posted on August14,2023</p>
+
+
+        </div>
+      </div>
+      <div class="load_button">
+        <button class="load_btn">load more review</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section>
+    <div class="might_cointainer">
+      <div class="might_heading">
+        <h1 class="might_head">YOU MIGHT ALSO LIKE</h1>
+      </div>
+      <div class="card_cointainer" id="card_cointainer">
+   
+      </div>
+  </section>
+
+
+  <section>
+
+    <div class="email_box_main">
+      <div class="email_box">
+        <h1>STAY UP TO DATE ABOUT<br> OUR OFFERS</h1>
+        <div class="email_box_two">
+          <input type="text" placeholder="Enter your email address" class="email_box_two_input">
+          <button class="email_box_two_input">Suscribe to Newsletter</button>
+        </div>
+      </div>
+    </div>
+
+
+
+
+    <div class="footer_width">
+      <div class="footer">
+        <div class=" footer1">
+          <h1>SHOP.CO</h1>
+          <p>
+            we have clothes that suits your style and which you are proud to wear.From men to women.
+          </p>
+        </div>
+        <div class="footers footer2">
+          <h1>CAMPANY</h1>
+          <ul>
+            <li class="list">
+              <a class="footer_anker anker" href="">About</a>
+            </li>
+            <li class="list">
+              <a class="footer_anker anker" href="">Features</a>
+            </li>
+            <li class="list">
+              <a class="footer_anker anker" href="">Work</a>
+            </li>
+            <li class="list">
+              <a class="footer_anker anker" href="">Career</a>
+            </li>
+          </ul>
+        </div>
+        <div class="footers footer3">
+          <h1>HELP</h1>
+          <ul>
+            <li class="list">
+              <a class="footer_anker anker" href="">Customer Support</a>
+            </li>
+            <li class="list">
+              <a class="footer_anker anker" href="">Delivery Details</a>
+            </li>
+            <li class="list">
+              <a class="footer_anker anker" href="">Terms& Conditions</a>
+            </li>
+            <li class="list">
+              <a class="footer_anker anker" href="">Privacy Policy</a>
+            </li>
+
+          </ul>
+        </div>
+        <div class="footers footer4">
+          <h1>FAQ</h1>
+          <ul>
+            <li class="list">
+              <a class="footer_anker anker" href="">Account</a>
+            </li>
+            <li class="list">
+              <a class="footer_anker anker" href="">Manage Deliveries</a>
+            </li>
+            <li class="list">
+              <a class="footer_anker anker" href="">Orders</a>
+            </li>
+          </ul>
+        </div>
+        <div class="footers footer3">
+          <h1>Resources</h1>
+          <ul>
+            <li class="list">
+              <a class="footer_anker anker" href="">Free eBooks</a>
+            </li>
+            <li class="list">
+              <a class="footer_anker anker" href="">Development Tutorial</a>
+            </li>
+            <li class="list">
+              <a class="footer_anker anker" href="">How -toBlog</a>
+            </li>
+            <li class="list">
+              <a class="footer_anker anker" href="">Youtube Playlist</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+    <hr style="color: aliceblue;">
+    <div class="footer-bottom">
+      <p>Shop.co &copy; 2000-2023. All Rights Reserved</p>
+      <div class="payment-icons">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Visa_Logo.png" class="visa_image" alt="Visa">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" class="visa_image" alt="PayPal">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrx0orYUTJbEtlWc_RcLN4QPR1Nr-I-6N_iQ&s"
+          alt="Apple Pay" class="visa_image">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR4ArUxtci1ip0bL0K9hs9QtwcJGy_gu9iYA&s"
+          alt="Google Pay" class="visa_image">
+      </div>
+    </div>
+
+  </section>
+
+ <script src="/assest/js/navbar.js"></script>
+  <script src="/assest/js/products.js"></script>
+  <script src="/assest/js/details.js"></script>
+
+</body>
+
+</html>

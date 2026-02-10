@@ -1,0 +1,88 @@
+:root {
+  --toast-color: blue;
+}
+
+.toast {
+  position: fixed;
+
+  top: 30px;
+  right: 25px;
+  display: flex;
+  border-radius: 15px;
+  padding: 10px;
+  height: 70px;
+  width: 300px;
+  transform: translateX(400px);
+  justify-content: space-between;
+  z-index: 100000;
+  box-shadow: 0 0 10px rgba(89, 88, 88, 0.628);
+  background-color: white;
+  transition: all 1s ease;
+}
+
+.toast.active {
+ 
+  transform: translateX(0);
+
+}
+
+
+
+
+.toast_button {
+  height: 40px;
+  width: 120px;
+}
+
+.sucess {
+  display: flex;
+  flex-direction: column;
+  margin: 0 20px;
+  position: absolute;
+  left: 42px;
+  bottom: 20px;
+}
+
+.circle {
+  font-size: 30px;
+}
+
+.span {
+  font-size: 20px;
+}
+
+.changes {
+  font-size: 17px;
+  opacity: 0.5;
+}
+
+.tickk_icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.line {
+  border-radius: 5px;
+  height: 2px;
+  border-bottom: 2px solid #1a21ff;
+
+  position: absolute;
+  bottom: 0;
+
+}
+
+.toast.active .line {
+  animation: line 5.3s linear;
+}
+
+@keyframes line {
+  0% {
+    width: 100%;
+  }
+
+  100% {
+    width: 0%;
+  }
+}
